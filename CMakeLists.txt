@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.21)
+project(BoostExample)
+find_package(Boost REQUIRED COMPONENTS filesystem)
+add_executable(myserver server.cpp)
+target_include_directories(myserver PRIVATE Boost::filesystem)

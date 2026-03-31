@@ -1,0 +1,3 @@
+/home/nasma/client-server/build/CMakeFiles/myserver.dir
+/home/nasma/client-server/build/CMakeFiles/edit_cache.dir
+/home/nasma/client-server/build/CMakeFiles/rebuild_cache.dir
